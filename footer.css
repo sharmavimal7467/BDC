@@ -1,0 +1,85 @@
+.main-footer{
+    background-color: #F4F4F4;
+    padding-top: 51px;
+    position: relative;
+}
+.main-footer .container .upper-footer{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    /* align-items: center; */
+    padding-bottom: 50px;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.footer-logo-height{
+    max-height: fit-content;
+}
+
+.footer-menu-items-color p{
+    margin-bottom: 10px;
+}
+
+.footer-menu-items-color a{
+    color: #383838;
+    text-decoration: none;
+}
+
+.footer-input-feild-heading{
+    color: #818181;
+    font-size: 18px;
+    /* margin-bottom: 20px; */
+}
+
+.footer-input-feild{
+    padding-left: 11px;
+    padding-block: 12px;
+    background-color: #FFFFFF;
+    border: 1px solid #F0F0F0;
+    border-radius: 2px;
+    font-size: 14px;
+    color: #818181;
+    min-width: 272px;
+    /* display: block; */
+}
+
+.footer-input-feild-btn{
+    padding-inline: 12px;
+    padding-block: 13px;
+    background-color: #3971B1 ;
+    font-size: 12px;
+    color: #FFFFFF;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    max-width: 130px;
+}
+
+.footer-input-feild-btn:hover{
+    background-color: #5A8DD9;
+    color: #000;
+}
+
+.input-feild-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: fit-content;
+}
+
+.lower-footer{
+    padding-block: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.iso-certificate{
+    color: #818181;
+    font-size: 14px;
+}
+
+.lower-footer-social-media{
+    cursor: pointer;
+}
+

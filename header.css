@@ -1,0 +1,125 @@
+.nav-outermost{
+    position: relative;
+}
+
+.logo{
+    padding-inline: 24px;
+    padding-block: 10px;
+    color: #3C3C3C;
+    background-color: #E4E4E4;
+    max-width: fit-content;
+}
+
+.header-outer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 35px !important;
+    border-bottom: 1px solid #F4F4F4;
+    z-index: 999;
+    position: relative;
+}
+
+.menu-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.menu-items a{
+        color: #3C3C3C !important;
+        text-decoration: none;
+    }
+
+.map-image-container{
+    max-width: 838px;
+    max-height: 683px;
+    margin-bottom: 60px;
+}
+.map-image-wrapper{
+ position: absolute;
+    right: 0px;
+    top: 0px;
+}
+
+.contact-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 420px;
+}
+
+.contact-us{
+    font-size: 36px;
+    color: #3C3C3C;
+    padding-top: 80px;
+    margin-bottom: 70px;
+}
+
+.contact-us-description{
+    font-size: 22px;
+    color: #646464;
+    margin-bottom: 100px;
+    max-width: 398px;
+}
+
+.send-us-enquiry{
+    font-size: 26px;
+    color: #3971B1;
+    margin-bottom: 70px;
+}
+
+.contant-us-form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 398px;
+}
+
+.contant-us-form input , .contant-us-form select{
+    border: none;
+    border-bottom: 1px solid #8E8E8E;
+    outline: none;
+    padding-bottom: 20px;
+    color: #8E8E8E;
+    font-size: 16px;
+    background: transparent; 
+}
+.contant-us-form input::placeholder{
+    color: #8E8E8E;
+    font-size: 16px;
+}
+
+.map-description{
+ font-size: 28px;   
+ color: #383838;
+ position: relative;
+ max-width: 479px;
+ margin-bottom: 50px;
+}
+.map-info-details{
+    font-size: 16px;
+    color: #8E8E8E;
+ max-width: 479px;
+ margin-bottom: 50px;
+}
+
+.sales-enquiry{
+    font-size: 26px;
+    color: #3971B1;
+ max-width: 479px;
+ margin-bottom: 30px;
+}
+
+.sales-enquiry-info{
+    font-size: 16px;
+    color: #8E8E8E;
+ max-width: 479px;
+}
+
+.sales-enquiry-container{
+    margin-bottom: 50px;
+}
+
+

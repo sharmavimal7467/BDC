@@ -1,0 +1,158 @@
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_100.otf") format("opentype");
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_100italic.otf") format("opentype");
+    font-weight: 100;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_300.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_300italic.otf") format("opentype");
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_500.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_500italic.otf") format("opentype");
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_700.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_700italic.otf") format("opentype");
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_900.otf") format("opentype");
+    font-weight: 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_900italic.otf") format("opentype");
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_1000.otf") format("opentype");
+    font-weight: 1000;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Museo Slab";
+    src: url("/font/Museo_Slab_1000italic.otf") format("opentype");
+    font-weight: 1000;
+    font-style: italic;
+}
+
+
+.normal-100{
+    font-family: "Museo Slab" , serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.italic-100{
+    font-family: "Museo Slab" , serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.normal-300{
+    font-family: "Museo Slab" , serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.italic-300{
+    font-family: "Museo Slab" , serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.normal-500{
+    font-family: "Museo Slab" , serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.italic-500{
+    font-family: "Museo Slab" , serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.normal-700{
+    font-family: "Museo Slab" , serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.italic-700{
+    font-family: "Museo Slab" , serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.normal-900{
+    font-family: "Museo Slab" , serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.italic-900{
+    font-family: "Museo Slab" , serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.normal-1000{
+    font-family: "Museo Slab" , serif;
+    font-weight: 1000;
+    font-style: normal;
+}
+
+.italic-1000{
+    font-family: "Museo Slab" , serif;
+    font-weight: 1000;
+    font-style: italic;
+}
+
+.logo-font-size{
+    font-size: 13px;
+}
+
+.footer-menu-font-size{
+    font-size: 14px;
+}

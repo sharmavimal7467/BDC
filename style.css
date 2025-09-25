@@ -1,0 +1,24 @@
+@import "./Typography.css";
+@import "./header.css";
+@import "./footer.css";
+@import "./ScrollToTop.css";
+
+body ,p{
+    padding: 0px;
+    margin: 0px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;   /* centers the container */
+  padding: 0 15px;  /* horizontal padding */
+  box-sizing: border-box;
+}
+
+.main-body{
+    position: relative;
+}
+
+
+
